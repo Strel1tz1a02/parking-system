@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+debug_chars/
+debug_inputs/
+dataset/
+project.zip
